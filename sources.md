@@ -26,8 +26,13 @@
 - **Source:** Local observations and information about Kabadi collectors.
 - Scrap collectors collect materials such as old notebooks, paper and metal.
 - These materials are handled separately from regular household waste collection.
+## 4. Irregular Waste Collection
 
-## 4. Data Limitations
+- **Source:** Personal household observation.
+- Waste collectors sometimes do not arrive during the usual collection period of 5:00 AM – 6:00 AM.
+- This can cause delays in household waste collection.
+
+## 5. Data Limitations
 
 - The current dataset contains one household record.
 - Information is based on observations and local knowledge.
