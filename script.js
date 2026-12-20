@@ -49,6 +49,7 @@ const updateDisplay = () => {
         record.household.toLowerCase().includes(search) ||
         record.area.toLowerCase().includes(search) ||
         record.category.toLowerCase().includes(search)
+        || record.collectionDays.toLowerCase().includes(search)
     );
 
     if (categoryFilter.value !== "all") {

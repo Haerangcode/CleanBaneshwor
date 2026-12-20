@@ -53,6 +53,7 @@ I did not independently write a complete JavaScript feature from scratch. Howeve
 - Identifying errors and reporting them during testing.
 - Checking search, filtering, sorting, favourites and form validation.
 - Testing the website using Lighthouse and Developer Tools.
+- Modified the JavaScript search functionality myself to also search collection days, then tested it using Live Server.
 
 I understand that I need to practise explaining and modifying the code myself for the viva.
 
