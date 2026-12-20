@@ -1,34 +1,74 @@
 # AI Usage Log
 
 ## Project: CleanBaneshwor
+**Topic:** Local Waste Management in New Baneshwor  
+**SDG:** SDG 11 – Sustainable Cities and Communities
 
-I used ChatGPT as an AI learning assistant while developing this website.
+I used ChatGPT as a learning assistant during the development of this project.
 
-### Areas where AI assistance was used
+### 1. Five important prompts and how I used the answers
 
-1. **Project planning:** Helped choose waste management in New Baneshwor as the local issue related to SDG 11.
-2. **HTML:** Helped create the website structure, navigation, sections and report form.
-3. **CSS:** Helped improve the website's appearance, responsiveness, colours and animations.
-4. **JavaScript:** Explained and helped implement search, category filtering, sorting, favourites, summaries and form validation.
-5. **JSON:** Helped structure the local waste collection data.
-6. **Documentation:** Helped prepare README.md, sources.md and NETWORK.md.
-7. **Testing:** Helped understand browser errors, caching, network requests and Lighthouse results.
-8. **GitHub:** Provided guidance on creating a repository and publishing the project.
+**Prompt 1: Help me start a waste management website project using VS Code.**
 
-### What I learned
+- AI helped me plan the website structure.
+- I used the guidance to create the HTML, CSS, JavaScript and JSON files.
 
-- Basic HTML, CSS and JavaScript.
-- How to load JSON data using fetch().
-- How to use localStorage.
-- How search, filtering and sorting work.
-- How to test a website using browser developer tools.
-- How to check website performance and accessibility using Lighthouse.
-- Basic Git and GitHub workflow.
+**Prompt 2: Help me create a clean and attractive website design.**
 
-### Personal contribution
+- AI suggested CSS variables, colours, layouts and animations.
+- I used and adjusted the suggestions to improve the website's appearance.
 
-I created and tested the project in VS Code, checked the website's features, collected local household observations and made changes based on testing.
+**Prompt 3: How can I load waste management records from a JSON file?**
 
-### Note
+- AI explained the JavaScript fetch() method.
+- I used the explanation to load data.json and display records on the website.
 
-AI assistance was used for learning, explanations, debugging and development support. The project was reviewed and tested by me.
+**Prompt 4: Help me add search, filtering, sorting and favourites.**
+
+- AI explained how to use JavaScript array methods and localStorage.
+- I tested these features and checked that favourites remained after refreshing the page.
+
+**Prompt 5: Help me test my website using Lighthouse and browser Developer Tools.**
+
+- AI explained website performance, accessibility, HTTP requests, response headers and caching.
+- I used this guidance to test my website and prepare NETWORK.md.
+
+### 2. One example where AI was wrong or unhelpful
+
+During the GitHub upload process, AI initially suggested using the VS Code "Accept Current Change" option to resolve a README.md merge conflict.
+
+This did not resolve the conflict successfully.
+
+I then used Git commands to keep my local README.md, stage the resolved file and complete the merge.
+
+This taught me that AI suggestions should be checked rather than followed blindly.
+
+### 3. My own contribution
+
+I did not independently write a complete JavaScript feature from scratch. However, I actively participated in developing the project by:
+
+- Creating and organizing the project files in VS Code.
+- Providing local waste management observations.
+- Copying, applying and testing the suggested code.
+- Identifying errors and reporting them during testing.
+- Checking search, filtering, sorting, favourites and form validation.
+- Testing the website using Lighthouse and Developer Tools.
+
+I understand that I need to practise explaining and modifying the code myself for the viva.
+
+### 4. What I learned
+
+- HTML5 semantic structure.
+- CSS styling, Flexbox and Grid.
+- JavaScript DOM manipulation.
+- Loading JSON using fetch().
+- Search, filtering and sorting.
+- Using map(), filter() and reduce().
+- Saving information with localStorage.
+- JavaScript form validation.
+- Git and GitHub basics.
+- Testing websites with Lighthouse and Developer Tools.
+
+### 5. Conclusion
+
+AI helped me understand concepts, solve errors and develop the project. I tested the website, checked the results and used local observations to make the project relevant to my community.
