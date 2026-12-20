@@ -77,3 +77,6 @@ Our goal is to encourage better waste management practices and contribute toward
 **Project:** CleanBaneshwor  
 **SDG:** 11 – Sustainable Cities and Communities  
 **Location:** New Baneshwor, Kathmandu, Nepal
+## 🔗 Live Website
+
+https://haerangcode.github.io/CleanBaneshwor/
