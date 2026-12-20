@@ -1,0 +1,331 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+        content="CleanBaneshwor is a local awareness project about waste management in New Baneshwor, Kathmandu.">
+
+    <title>CleanBaneshwor | Cleaner Community</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+    <header>
+        <nav class="navbar">
+
+            <a href="#home" class="logo">🌱 CleanBaneshwor</a>
+
+            <div class="nav-links">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#places">Waste Services</a>
+                <a href="#findings">Local Findings</a>
+                <a href="#report">Report</a>
+            </div>
+
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- HOME -->
+        <section id="home" class="hero">
+
+            <div class="hero-content">
+
+                <p class="tagline">
+                    SDG 11 · Sustainable Cities and Communities
+                </p>
+
+                <h1>
+                    A Cleaner New Baneshwor Starts With Us.
+                </h1>
+
+                <p>
+                    Discover local waste management information
+                    and help make our community cleaner and greener.
+                </p>
+
+                <a href="#places" class="hero-btn">
+                    Explore Information
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- ABOUT -->
+        <section id="about" class="about">
+
+            <h2>About Our Project</h2>
+
+            <p>
+                CleanBaneshwor is a local awareness project focused
+                on waste management in New Baneshwor, Kathmandu.
+                It aims to help residents understand waste collection,
+                recycling and responsible waste disposal.
+            </p>
+
+        </section>
+
+
+        <!-- WASTE SERVICES -->
+        <section id="places" class="services">
+
+            <h2>Local Waste Information</h2>
+
+            <p>
+                Explore waste management information collected
+                from our local community.
+            </p>
+
+            <div class="controls">
+
+                <input
+                    type="search"
+                    id="searchInput"
+                    placeholder="Search information..."
+                    aria-label="Search waste information"
+                >
+
+                <select id="categoryFilter" aria-label="Filter by category">
+
+                    <option value="all">All Categories</option>
+
+                </select>
+
+                <select id="sortSelect" aria-label="Sort by monthly fee">
+
+                    <option value="default">Default order</option>
+                    <option value="low">Fee: Low to High</option>
+                    <option value="high">Fee: High to Low</option>
+
+                </select>
+
+            </div>
+
+            <div id="summary" class="summary" aria-live="polite">
+                Loading summary...
+            </div>
+
+            <div id="recordsContainer" class="records-grid">
+
+                <p>Loading information...</p>
+
+            </div>
+
+        </section>
+
+
+        <!-- LOCAL FINDINGS -->
+        <section id="findings" class="about">
+
+            <h2>What We Found in Our Area</h2>
+
+            <p>
+                Based on observations and information collected
+                from our local community in New Baneshwor:
+            </p>
+
+            <div class="records-grid">
+
+                <article class="record-card">
+
+                    <h3>🌅 Daily Collection</h3>
+
+                    <p>
+                        Regular household waste is collected every
+                        day between 5:00 AM and 6:00 AM.
+                    </p>
+
+                </article>
+
+
+                <article class="record-card">
+
+                    <h3>💰 Monthly Fee</h3>
+
+                    <p>
+                        Households pay NPR 500 per month for
+                        regular waste collection.
+                    </p>
+
+                </article>
+
+
+                <article class="record-card">
+
+                    <h3>⚠️ Payment Required</h3>
+
+                    <p>
+                        Waste is not collected from households
+                        that do not pay the monthly fee.
+                    </p>
+
+                </article>
+
+
+                <article class="record-card">
+
+                    <h3>🗑️ Mixed Waste</h3>
+
+                    <p>
+                        Regular collectors take the mixed
+                        household waste placed in trash bins.
+                    </p>
+
+                </article>
+
+
+                <article class="record-card">
+
+                    <h3>♻️ Kabadi Collectors</h3>
+
+                    <p>
+                        Scrap collectors take recyclable materials
+                        such as old notebooks, paper and metal.
+                    </p>
+
+                </article>
+
+
+                <article class="record-card">
+
+                    <h3>🚛 Large Waste Items</h3>
+
+                    <p>
+                        Large waste items are not accepted by
+                        regular household waste collectors.
+                    </p>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- REPORT FORM -->
+        <section id="report" class="report">
+
+            <h2>Report or Add Waste Information</h2>
+
+            <p>
+                Help us improve our local waste management information.
+            </p>
+
+            <form id="reportForm" novalidate>
+
+                <label for="name">
+                    Location or household name
+                </label>
+
+                <input
+                    type="text"
+                    id="name"
+                    required
+                    placeholder="Enter household name"
+                >
+
+
+                <label for="area">
+                    Area / Tole
+                </label>
+
+                <input
+                    type="text"
+                    id="area"
+                    required
+                    placeholder="Enter your area"
+                >
+
+
+                <label for="category">
+                    Waste category
+                </label>
+
+                <select id="category" required>
+
+                    <option value="">Choose category</option>
+                    <option value="Household">Household</option>
+                    <option value="Recycling">Recycling</option>
+                    <option value="Collection">Collection</option>
+
+                </select>
+
+
+                <label for="days">
+                    Collection days
+                </label>
+
+                <input
+                    type="text"
+                    id="days"
+                    required
+                    placeholder="Example: Every day"
+                >
+
+
+                <label for="time">
+                    Collection time
+                </label>
+
+                <input
+                    type="time"
+                    id="time"
+                    required
+                >
+
+
+                <label for="fee">
+                    Monthly fee (NPR)
+                </label>
+
+                <input
+                    type="number"
+                    id="fee"
+                    min="0"
+                    required
+                    placeholder="Enter monthly fee"
+                >
+
+
+                <button type="submit">
+                    Submit Information
+                </button>
+
+                <p id="formMessage" aria-live="polite"></p>
+
+            </form>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer>
+
+        <p>© 2026 CleanBaneshwor | SDG 11</p>
+
+        <p>
+            Building a cleaner and greener community.
+        </p>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
