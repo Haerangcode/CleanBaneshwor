@@ -34,6 +34,7 @@
 
 ## 5. Data Limitations
 
+
 - The current dataset contains one household record.
 - Information is based on observations and local knowledge.
 - The final destination of collected waste is unknown.

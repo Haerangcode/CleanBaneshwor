@@ -1,3 +1,9 @@
+
+/* =====================================
+   CLEANBANESHWOR - MAIN STYLES
+===================================== */
+
+/* COLOR VARIABLES */
 :root {
     --primary: #168653;
     --primary-light: #e2f5e9;
@@ -10,6 +16,7 @@
     --shadow: 0 12px 35px rgba(18, 75, 53, 0.08);
 }
 
+/* GENERAL */
 * {
     margin: 0;
     padding: 0;
@@ -29,7 +36,13 @@ body {
     overflow-x: hidden;
 }
 
-/* NAVIGATION */
+section {
+    scroll-margin-top: 90px;
+}
+
+/* =====================================
+   NAVIGATION
+===================================== */
 
 header {
     background: rgba(255, 255, 255, 0.92);
@@ -93,19 +106,36 @@ header {
     width: 100%;
 }
 
-/* HERO */
+#themeToggle {
+    padding: 9px 13px;
+    border-radius: 9px;
+    cursor: pointer;
+    border: 1px solid var(--border);
+    background: var(--white);
+    font-size: 18px;
+}
+
+/* =====================================
+   HERO SECTION
+===================================== */
 
 .hero {
     min-height: 570px;
     display: flex;
     align-items: center;
     padding: 80px 9%;
-    background: linear-gradient(
-        135deg,
-        rgba(8, 45, 29, 0.96),
-        rgba(22, 134, 83, 0.88),
-        rgba(22, 160, 133, 0.85)
-    );
+
+    background:
+        linear-gradient(
+            rgba(10, 15, 20, 0.58),
+            rgba(10, 15, 20, 0.58)
+        ),
+        url("images/hero-bg.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
     color: white;
 }
 
@@ -116,8 +146,8 @@ header {
 
 .tagline {
     display: inline-block;
-    color: #c2f5d1;
-    background: rgba(255, 255, 255, 0.12);
+    color: #ffffff;
+    background: rgba(22, 134, 83, 0.45);
     padding: 8px 16px;
     border-radius: 30px;
     font-weight: bold;
@@ -131,11 +161,12 @@ header {
     line-height: 1.12;
     margin-bottom: 22px;
     letter-spacing: -1.5px;
+    color: white;
 }
 
 .hero p {
     font-size: 18px;
-    color: #e0f1e5;
+    color: #ffffff;
     margin-bottom: 30px;
     max-width: 570px;
 }
@@ -157,7 +188,9 @@ header {
     box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
 }
 
-/* SECTIONS */
+/* =====================================
+   MAIN SECTIONS
+===================================== */
 
 .about,
 .services,
@@ -170,10 +203,6 @@ header {
 .about {
     text-align: center;
     max-width: 950px;
-}
-
-section {
-    scroll-margin-top: 90px;
 }
 
 section h2 {
@@ -190,7 +219,58 @@ section h2 {
     margin-bottom: 25px;
 }
 
-/* SEARCH AND FILTERS */
+/* =====================================
+   IMAGE CARDS
+===================================== */
+
+.image-cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+    margin: 30px 0;
+}
+
+.image-card {
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: var(--shadow);
+    transition: transform 0.35s ease, box-shadow 0.35s ease;
+}
+
+.image-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 18px 35px rgba(0, 0, 0, 0.16);
+}
+
+.image-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.5s ease;
+}
+
+.image-card:hover img {
+    transform: scale(1.06);
+}
+
+.image-card h3 {
+    padding: 12px 15px 0;
+    margin: 0;
+    color: var(--dark);
+}
+
+.image-card p {
+    padding: 5px 15px 15px;
+    margin: 0;
+    color: var(--muted);
+}
+
+/* =====================================
+   SEARCH AND FILTERS
+===================================== */
 
 .controls {
     display: flex;
@@ -219,7 +299,9 @@ section h2 {
     min-width: 150px;
 }
 
-/* SUMMARY */
+/* =====================================
+   SUMMARY
+===================================== */
 
 .summary {
     background: white;
@@ -233,7 +315,9 @@ section h2 {
     animation: fadeIn 0.6s ease;
 }
 
-/* CARDS */
+/* =====================================
+   RECORD CARDS
+===================================== */
 
 .records-grid {
     display: grid;
@@ -286,7 +370,9 @@ section h2 {
     transform: translateY(-3px);
 }
 
-/* FORM */
+/* =====================================
+   REPORT FORM
+===================================== */
 
 .report form {
     max-width: 650px;
@@ -340,7 +426,9 @@ form button:hover {
     margin-top: 5px;
 }
 
-/* FOOTER */
+/* =====================================
+   FOOTER
+===================================== */
 
 footer {
     text-align: center;
@@ -355,7 +443,9 @@ footer p {
     font-size: 14px;
 }
 
-/* ANIMATIONS */
+/* =====================================
+   ANIMATIONS
+===================================== */
 
 @keyframes fadeInUp {
     from {
@@ -389,7 +479,138 @@ footer p {
     }
 }
 
-/* TABLET */
+/* =====================================
+   DARK MODE
+===================================== */
+
+body.dark-mode {
+    background: #101114;
+    color: #e8e8eb;
+}
+
+body.dark-mode header,
+body.dark-mode .navbar {
+    background: #18191e;
+}
+
+body.dark-mode .logo {
+    color: #8ee0ad;
+}
+
+body.dark-mode .nav-links a {
+    color: #e8e8eb;
+}
+
+body.dark-mode .nav-links a:hover {
+    color: #8ee0ad;
+}
+
+body.dark-mode #themeToggle {
+    background: #25262d;
+    color: white;
+    border-color: #44454e;
+}
+
+body.dark-mode .about,
+body.dark-mode .services,
+body.dark-mode .report {
+    background: #101114;
+}
+
+body.dark-mode section h2,
+body.dark-mode .record-card h3 {
+    color: #e8e8eb;
+}
+
+body.dark-mode .about > p,
+body.dark-mode .services > p,
+body.dark-mode .report > p {
+    color: #b5bbc2;
+}
+
+body.dark-mode .record-card,
+body.dark-mode .image-card,
+body.dark-mode .summary,
+body.dark-mode .report form {
+    background: #1c1d23;
+    color: #e8e8eb;
+    border-color: #303139;
+}
+
+body.dark-mode .record-card p,
+body.dark-mode .image-card p {
+    color: #b5bbc2;
+}
+
+body.dark-mode .image-card h3 {
+    color: #e8e8eb;
+}
+
+body.dark-mode .summary {
+    border-left-color: var(--primary);
+}
+
+body.dark-mode .controls input,
+body.dark-mode .controls select,
+body.dark-mode form input,
+body.dark-mode form select {
+    background: #25262d;
+    color: white;
+    border-color: #3a3b44;
+}
+
+body.dark-mode form label {
+    color: #e8e8eb;
+}
+
+body.dark-mode .hero {
+    background-image:
+        linear-gradient(
+            rgba(10, 15, 20, 0.65),
+            rgba(10, 15, 20, 0.65)
+        ),
+        url("images/hero-bg.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+body.dark-mode .hero-content {
+    background: transparent;
+    border: none;
+    box-shadow: none;
+}
+
+body.dark-mode .hero h1,
+body.dark-mode .hero p,
+body.dark-mode .hero .tagline {
+    color: white;
+}
+
+body.dark-mode .hero .tagline {
+    background: rgba(22, 134, 83, 0.35);
+}
+
+body.dark-mode .hero-btn {
+    background: #292a31;
+    color: white;
+    border: 1px solid #44454e;
+}
+
+body.dark-mode .hero-btn:hover {
+    background: #383941;
+    color: white;
+}
+
+body.dark-mode footer {
+    background: #18191e;
+    color: #e8e8eb;
+}
+
+/* =====================================
+   TABLET RESPONSIVENESS
+===================================== */
 
 @media (max-width: 850px) {
     .records-grid {
@@ -405,7 +626,19 @@ footer p {
     }
 }
 
-/* MOBILE */
+/* =====================================
+   MOBILE RESPONSIVENESS
+===================================== */
+
+@media (max-width: 700px) {
+    .image-cards {
+        grid-template-columns: 1fr;
+    }
+
+    .image-card img {
+        height: 200px;
+    }
+}
 
 @media (max-width: 550px) {
     .navbar {
@@ -451,7 +684,9 @@ footer p {
     }
 }
 
-/* ACCESSIBILITY */
+/* =====================================
+   ACCESSIBILITY
+===================================== */
 
 @media (prefers-reduced-motion: reduce) {
     *,
